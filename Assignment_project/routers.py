@@ -1,0 +1,13 @@
+class Db_Router:
+    def db_read(self,model):
+        if model._meta.app_label=='Products':
+            return 'second_db'
+        return 'default'
+    def db_write(self,model):
+        if model._meta.app_label=='Products':
+            return 'second_db'
+        return 'default'
+    def Migrate_db(self,db,app_label):
+        if app_label=='Products':
+            return db=='second_db'
+        return db=='default'
