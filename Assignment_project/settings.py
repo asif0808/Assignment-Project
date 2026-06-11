@@ -81,7 +81,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'first_db',
         'USER':'root',
-        'PASSWORD':'4124',
+        'PASSWORD':'****',
         'HOST':'localhost',
         'PORT':'3306'
     },
@@ -89,7 +89,7 @@ DATABASES = {
     'ENGINE': 'django.db.backends.mysql',
     'NAME': 'second_db',
     'USER':'root',
-    'PASSWORD':'4124',
+    'PASSWORD':'****',
     'HOST':'localhost',
     'PORT':'3306'
     }
